@@ -2,3 +2,15 @@
 .lang-switch{display:inline-flex;align-items:center;justify-content:center;min-width:42px;height:40px;padding:0 12px;border:1px solid rgba(46,170,220,.55);border-radius:8px;color:var(--navy);font-weight:700;text-decoration:none;white-space:nowrap}.hdr:not(.light) .lang-switch{color:#fff;border-color:rgba(255,255,255,.45)}
 html[dir="ltr"] body{direction:ltr;text-align:left;font-family:'IBM Plex Sans Arabic',Arial,sans-serif}html[dir="ltr"] .hdr nav ul{direction:ltr}html[dir="ltr"] .hero .actions,html[dir="ltr"] .actions{direction:ltr}html[dir="ltr"] .hero .bg{object-position:center}html[dir="ltr"] .crumbs{direction:ltr}html[dir="ltr"] .qa summary{direction:ltr}html[dir="ltr"] .qa summary::after{margin-left:auto;margin-right:0}html[dir="ltr"] .fgrid{text-align:left}html[dir="ltr"] .f input,html[dir="ltr"] .f textarea,html[dir="ltr"] .f select{text-align:left}html[dir="ltr"] .ftr .top{text-align:left}html[dir="ltr"] .bottom{direction:ltr}html[dir="ltr"] .hero-stats .stats{direction:ltr}html[dir="ltr"] .fleet,html[dir="ltr"] .features,html[dir="ltr"] .vals,html[dir="ltr"] .steps{direction:ltr}
 @media(max-width:900px){.bar .lang-switch{margin-inline-start:auto}html[dir="ltr"] .hdr nav{direction:ltr}}
+
+/* Card components for the English pages, matching the existing Arabic design system. */
+html[dir="ltr"] body{font-family:Arial,Helvetica,sans-serif}
+.features .feature,.vals article,.steps article{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:30px;box-shadow:0 8px 28px -24px rgba(14,33,64,.35)}
+.features .feature h2,.features .feature h3,.vals article h3,.steps article h3{font-size:22px;font-weight:700;color:var(--navy);margin:0 0 12px}
+.features .feature p,.vals article p,.steps article p{color:var(--muted);line-height:1.85}
+.fleet article{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;display:flex;flex-direction:column;padding-bottom:22px}
+.fleet article img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.fleet article h3{font-size:21px;font-weight:700;padding:18px 20px 6px}
+.fleet article p{padding:0 20px;color:var(--muted);line-height:1.8;flex:1}
+.fleet article b{display:block;margin:14px 20px 0;color:var(--cyan);font-weight:700}
+html[dir="ltr"] .hdr nav a{font-size:14px}
