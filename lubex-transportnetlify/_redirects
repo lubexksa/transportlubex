@@ -2,5 +2,4 @@
 /our-projects   /ourservices/   301
 /ar/*           /:splat         301
 /ar_001/*       /:splat         301
-/en/*           /               301
 /en_US/*        /               301
